@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env
+.env.local
+backend/.venv/
+backend/app/__pycache__/
+__pycache__/
+.DS_Store
+backend/data/uploads/
+backend/data/faiss_index/
